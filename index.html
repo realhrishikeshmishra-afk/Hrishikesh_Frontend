@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hrishikesh Mishra — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Cinzel:wght@400;500;600&family=Covered+By+Your+Grace&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=Playfair+Display:ital,wght@0,400..600;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Minimal side slide navigation -->
+  <nav class="slide-nav" aria-label="Portfolio sections">
+    <button class="slide-dot active" data-target="slide-1" aria-label="Slide 1: Cover"></button>
+    <button class="slide-dot" data-target="slide-2" aria-label="Slide 2: Setup of the Day"></button>
+    <button class="slide-dot" data-target="slide-3" aria-label="Slide 3: Hrishikesh Mishra"></button>
+    <button class="slide-dot" data-target="slide-4" aria-label="Slide 4: Meet Hrishi"></button>
+    <button class="slide-dot" data-target="slide-5" aria-label="Slide 5: Key Achievements"></button>
+    <button class="slide-dot" data-target="slide-6" aria-label="Slide 6: Skills"></button>
+    <button class="slide-dot" data-target="slide-7" aria-label="Slide 7: Hobbies"></button>
+    <button class="slide-dot" data-target="slide-8" aria-label="Slide 8: Experience"></button>
+    <button class="slide-dot" data-target="slide-9" aria-label="Slide 9: Contact"></button>
+  </nav>
+
+  <main class="portfolio-container">
+    <!-- SLIDE 1: Hero / Lockscreen -->
+    <section id="slide-1" class="slide slide-hero">
+      <img
+        src="assets/images/slide1-hero.jpg"
+        alt="Mountain sunset hiker 11:11"
+        class="hero-bg"
+      />
+      <div class="hero-overlay">
+        <div class="hero-top-row">
+          <div class="hero-date-block">
+            <span class="hand-title">14 FEB</span>
+            <div class="hero-rule hero-rule-left"></div>
+          </div>
+          <div class="hero-rule hero-rule-mid"></div>
+          <div class="hero-swipe-block">
+            <div class="hero-rule hero-rule-right"></div>
+            <button type="button" class="swipe-btn" id="swipe-up-btn">
+              <span class="hand-title">SWIPE IT<br />UP!</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: Desk Setup -->
+    <section id="slide-2" class="slide slide-desk">
+      <img
+        src="assets/images/slide2-desk.jpg"
+        alt="Desk setup with laptop, monitor, keyboard, books, and posters"
+        class="desk-bg"
+      />
+      <div class="desk-overlay">
+        <h2 class="hand-title desk-title">THE SETUP OF THE DAY!</h2>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: Name & Polaroid Gallery -->
+    <section id="slide-3" class="slide slide-polaroids">
+      <h1 class="script-title">HRISHIKESH MISHRA</h1>
+      <div class="clothesline-stage">
+        <img
+          src="assets/images/slide3-clothesline.png"
+          alt="Clothesline with four Polaroid frames"
+          class="clothesline-bg"
+        />
+        <div class="polaroid-slot polaroid-1">
+          <img src="assets/images/slide3-p1.jpg" alt="Mirror selfie with headphones" />
+        </div>
+        <div class="polaroid-slot polaroid-2">
+          <img src="assets/images/slide3-p2.jpg?v=2" alt="Portrait selfie" />
+        </div>
+        <div class="polaroid-slot polaroid-3">
+          <img src="assets/images/slide3-p3.jpg?v=2" alt="Looking up portrait" />
+        </div>
+        <div class="polaroid-slot polaroid-4">
+          <img src="assets/images/slide3-p4.jpg" alt="Denim shirt selfie" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: Meet Hrishi! (Photo Left / Text Right) -->
+    <section id="slide-4" class="slide slide-split">
+      <div class="split-photo">
+        <img src="assets/images/slide4-about.jpg" alt="Hrishikesh smiling in plaid shirt" />
+      </div>
+      <div class="split-text dark-paper">
+        <div class="text-inner">
+          <h2 class="editorial-heading">MEET<br />HRISHI!</h2>
+          <div class="editorial-body">
+            <p>
+              Completed the primary education<br />
+              from PODAR INTERNATIONAL SCHOOL,<br />
+              born and brought up<br />
+              in Goregaon, Mumbai.
+            </p>
+            <p>
+              Have an expertise in interior designing,<br />
+              fashion designing and deep spiritual<br />
+              knowledge.
+            </p>
+            <p>
+              Higher education from Xaviers, Mumbai<br />
+              and B.Tech degree from IIT Bombay!
+            </p>
+            <p>
+              By upcoming year 2030, gonna pursue<br />
+              BBA from Stanford University, California!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: Key Achievements (Text Left / Photo Right) -->
+    <section id="slide-5" class="slide slide-split slide-split-reverse">
+      <div class="split-text dark-paper">
+        <div class="text-inner">
+          <h2 class="editorial-heading">KEY<br />ACHIEVEMENTS</h2>
+          <ol class="editorial-list">
+            <li>1) Trained thousand plus interns.</li>
+            <li>2) At age of 16, crossed the income of 7 zeroes.</li>
+            <li>
+              3) Pursued entrepreneurship, fashion modeling and<br />
+              studies all at once.
+            </li>
+            <li>4) Worked with 100+ startups and scaled them well.</li>
+            <li>
+              5) Started the journey as an Angel Investor, founder<br />
+              of 10 ventures and worked as founding team<br />
+              member.
+            </li>
+          </ol>
+        </div>
+      </div>
+      <div class="split-photo">
+        <img
+          src="assets/images/slide5-achievements.jpg"
+          alt="Mirror selfie with iPhone and macOS FaceTime bar"
+        />
+      </div>
+    </section>
+
+    <!-- SLIDE 6: Skills (Photo Left / Text Right) -->
+    <section id="slide-6" class="slide slide-split">
+      <div class="split-photo">
+        <img src="assets/images/slide6-skills.jpg?v=2" alt="Close-up portrait" class="pos-top" />
+      </div>
+      <div class="split-text dark-paper">
+        <div class="text-inner">
+          <h2 class="editorial-heading">SKILLS</h2>
+          <ol class="editorial-list skills-list">
+            <li>
+              1) Software Developer, can play with<br />
+              codes.
+            </li>
+            <li>
+              2) iOS developer, with a great<br />
+              experience
+            </li>
+            <li>
+              3) Team management, can manage a<br />
+              good amount of team remotely and in-<br />
+              house
+            </li>
+            <li>
+              4) Adaptable, to get adapted easily<br />
+              in every culture
+            </li>
+            <li>
+              5) Workaholic, dedicating thousands of<br />
+              hours just to see the victory!
+            </li>
+            <li>
+              6) Business mindset, ambitions<br />
+              towards upscaling and making<br />
+              growth.
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: Hobbies! (Text Left / Photo Right) -->
+    <section id="slide-7" class="slide slide-split slide-split-reverse">
+      <div class="split-text dark-paper">
+        <div class="text-inner">
+          <h2 class="editorial-heading">HOBBIES!</h2>
+          <ol class="editorial-list hobbies-list">
+            <li>
+              1) Cafe hopping - roaming to random<br />
+              Pinteresty cafes
+            </li>
+            <li>2) Music-holic towards K-pop and western taste</li>
+            <li>3) Otaku</li>
+            <li>4) Reading fiction-based novels</li>
+            <li>5) Playing guitar at random eve</li>
+            <li>
+              6) Clicking Instagrammable pics and spamming stories at<br />
+              midnight
+            </li>
+            <li>
+              7) Travelholic — I mean why not if I spent teenage years in<br />
+              UK mountains!
+            </li>
+          </ol>
+        </div>
+      </div>
+      <div class="split-photo">
+        <img
+          src="assets/images/slide7-hobbies.jpg"
+          alt="Seated on brown leather sofa holding The Beatles vinyl"
+        />
+      </div>
+    </section>
+
+    <!-- SLIDE 8: Experience (Photo Left / Text Right) -->
+    <section id="slide-8" class="slide slide-split">
+      <div class="split-photo">
+        <img
+          src="assets/images/slide8-experience.jpg"
+          alt="Black and white smiling portrait in blazer"
+        />
+      </div>
+      <div class="split-text dark-paper">
+        <div class="text-inner text-inner-exp">
+          <h2 class="editorial-heading">EXPERIENCE</h2>
+          <ol class="editorial-list exp-list">
+            <li>
+              1) FBV Tech - Brand Strategist Director!<br />
+              FBV Tech has 3 branches such as Bookvenuez,<br />
+              Bookbanquetroom,<br />
+              Chefnomix (March 2024 - Jan 2025) in Bandra, Mumbai
+            </li>
+            <li>
+              2) Mitram 360 - Brand Manager!<br />
+              (Feb 2025 - May 2025) in Indore
+            </li>
+            <li>
+              3) Achieve - Software Developer!<br />
+              (July 2025 - Nov 2025) in Juhu, Mumbai
+            </li>
+            <li>
+              4) Accesc Living - Chief Strategic Officer<br />
+              (Dec 2025 - Jun 2026) remotely
+            </li>
+            <li>
+              5) JVedtech Medovation - IT Specialist!<br />
+              (Feb 2026 to July 2026) BKC, Mumbai
+            </li>
+          </ol>
+          <p class="exp-footnote">
+            Meanwhile BELVO VENTURES GROUP was going on in<br />
+            backend as freelance was getting rooted since school days!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: Contact / Outro -->
+    <section id="slide-9" class="slide slide-contact">
+      <div class="contact-bg-wrap">
+        <img
+          src="assets/images/slide9-contact.jpg"
+          alt="Monochrome portrait of Hrishikesh Mishra"
+          class="contact-bg-img"
+        />
+        <div class="contact-bg-fade"></div>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-left">
+          <h2 class="contact-name">Hrishikesh<br />Mishra</h2>
+          <p class="contact-bio">
+            I go crazy when it comes to being<br />
+            creative, loudest and youngest in<br />
+            the room! Truly passionate towards<br />
+            making impossible things possible<br />
+            every time!
+          </p>
+        </div>
+
+        <div class="contact-right">
+          <div class="contact-table">
+            <div class="contact-row">Author of 11:11 book</div>
+            <div class="contact-row">
+              <a href="tel:8928466820">8928466820</a>
+            </div>
+            <div class="contact-row">
+              <a href="mailto:hrishikesh@bvg.com">hrishikesh@bvg.com</a>
+            </div>
+            <div class="contact-row">Founder and CEO of BVG</div>
+            <div class="contact-row">Goregaon, Mumbai</div>
+            <div class="contact-row contact-socials">
+              <a
+                href="https://www.linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                class="social-link social-linkedin"
+              >
+                <span class="linkedin-word">Linked</span>
+                <svg viewBox="0 0 24 24" class="linkedin-badge" aria-hidden="true">
+                  <rect width="24" height="24" rx="3" fill="currentColor" />
+                  <path
+                    d="M7.5 19H4.8V10h2.7v9zM6.15 8.85a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1zM19.5 19h-2.7v-4.7c0-1.12-.02-2.56-1.56-2.56-1.56 0-1.8 1.22-1.8 2.48V19h-2.7V10h2.59v1.23h.04c.36-.68 1.24-1.4 2.56-1.4 2.74 0 3.24 1.8 3.24 4.15V19z"
+                    fill="#000"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                class="social-link"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a
+                href="https://www.facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                class="social-link"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+                </svg>
+              </a>
+              <a
+                href="https://x.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Twitter"
+                class="social-link"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
